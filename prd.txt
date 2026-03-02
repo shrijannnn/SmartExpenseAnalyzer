@@ -1,0 +1,215 @@
+
+# 📄 PRODUCT REQUIREMENTS DOCUMENT (PRD)
+
+## 🧾 Product Title
+
+Smart Expense Analyzer with Spending Prediction for Students
+
+---
+
+## 1. 📌 Product Overview
+
+The Smart Expense Analyzer is a Python-based command-line application designed to help students record, track, and analyze their daily expenses.
+The system provides spending insights, visual reports, and predicts future monthly expenses using a basic machine learning model.
+
+This product demonstrates data analytics, business insight generation, and predictive modeling.
+
+---
+
+## 2. 🎯 Product Objectives
+
+* Enable students to log and manage daily expenses
+* Provide category-wise and monthly spending analysis
+* Generate meaningful financial insights
+* Visualize spending trends using charts
+* Predict next month’s expenses using Linear Regression
+
+---
+
+## 3. 👤 Target Users
+
+* College students
+* Beginner users managing personal finances
+* Users with basic knowledge of Python
+
+---
+
+## 4. ❗ Problem Statement
+
+Students often fail to track their daily expenses, leading to poor budgeting and overspending.
+Existing finance tools are either too complex or mobile-only.
+There is a need for a simple analytics-based system that works locally and provides insights and predictions.
+
+---
+
+## 5. 🧩 Scope
+
+### ✅ In Scope
+
+* Add, view, and delete expense records
+* Store data in CSV file
+* Category-wise spending analysis
+* Monthly and daily expense calculations
+* Payment mode analysis
+* Data visualization (bar, pie, line charts)
+* Machine learning prediction for next month expense
+* Auto-generated financial insights
+
+### 🚫 Out of Scope
+
+* Multi-user login system
+* Cloud storage
+* Mobile application
+* Advanced deep learning models
+* Real-time bank integration
+
+---
+
+## 6. ⚙️ Functional Requirements
+
+### 6.1 Expense Entry
+
+The system shall allow the user to input:
+
+* Date (YYYY-MM-DD)
+* Category (Food, Travel, Shopping, Bills, Others)
+* Amount (numeric)
+* Payment Mode (Cash, UPI, Card)
+
+---
+
+### 6.2 Expense Management
+
+The system shall allow the user to:
+
+* View all expenses
+* Delete an expense entry
+* Filter expenses by date range
+
+---
+
+### 6.3 Data Storage
+
+* All expense data shall be stored in a CSV file
+* The system shall create the file automatically if it does not exist
+
+---
+
+### 6.4 Data Analysis
+
+The system shall compute:
+
+* Total spending
+* Average daily spending
+* Monthly spending
+* Category-wise spending
+* Highest spending category
+* Payment mode distribution
+
+---
+
+### 6.5 Business Insights
+
+The system shall generate insights such as:
+
+* Highest spending category
+* Percentage spending per category
+* Month-over-month spending change
+* Average daily expense
+
+---
+
+### 6.6 Data Visualization
+
+The system shall generate:
+
+* Bar chart for category-wise spending
+* Pie chart for payment mode distribution
+* Line chart for monthly spending trend
+
+---
+
+### 6.7 Machine Learning Prediction
+
+The system shall:
+
+* Aggregate monthly expenses
+* Train a Linear Regression model
+* Predict next month’s expense
+* Display the predicted value
+
+---
+
+## 7. 🧠 Non-Functional Requirements
+
+* The system shall be modular and maintainable
+* The system shall handle invalid input gracefully
+* The system shall run on Python 3.10+
+* The system shall execute within 2–3 seconds for normal datasets
+* The CLI interface shall be simple and user-friendly
+
+---
+
+## 8. 📊 Success Metrics
+
+The product will be considered successful if:
+
+* Users can add and retrieve expenses without errors
+* All analytics calculations are correct
+* Charts are generated successfully
+* The ML prediction runs without failure
+* The system handles empty datasets properly
+
+---
+
+## 9. ⚠️ Assumptions
+
+* Users will enter valid dates and numeric amounts
+* Dataset size will be small to medium (student usage)
+* The system will run locally on a personal computer
+
+---
+
+## 10. 🔒 Constraints
+
+* No external database (CSV only)
+* No GUI (CLI-based interface)
+* Basic ML model only
+
+---
+
+## 11. 🚀 Future Enhancements
+
+* Streamlit web interface
+* SQLite database integration
+* Budget alert system
+* PDF report generation
+* Multi-user support
+
+---
+
+## 12. 📅 High-Level Timeline
+
+| Phase         | Task            | Duration |
+| ------------- | --------------- | -------- |
+| Planning      | PRD, design     | 1 day    |
+| Development   | Core modules    | 2–3 days |
+| Visualization | Charts          | 1 day    |
+| ML Module     | Prediction      | 1 day    |
+| Testing       | Bug fixing      | 1 day    |
+| Documentation | README + report | 1 day    |
+
+---
+
+## 13. 📌 Value Proposition
+
+This project demonstrates:
+
+* Data processing and analytics
+* Business insight generation
+* Visualization skills
+* Machine learning implementation
+* Modular software design
+
+It aligns with real-world analytics solutions used in consulting and data-driven organizations.
+

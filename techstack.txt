@@ -1,0 +1,226 @@
+
+# 🧰 TECH STACK DOCUMENT
+
+## 📌 Project Title
+
+Smart Expense Analyzer with Spending Prediction for Students
+
+---
+
+## 1. 🎯 Purpose of This Document
+
+This document defines the technologies, tools, libraries, and system requirements used to develop the Smart Expense Analyzer application.
+
+It ensures clarity on:
+
+* Development environment
+* Dependencies
+* Data handling approach
+* Machine learning implementation
+
+---
+
+## 2. 💻 Programming Language
+
+### Python 3.10+
+
+Python is used because:
+
+* Beginner-friendly syntax
+* Strong support for data analysis
+* Extensive ML libraries
+* Fast development for CLI tools
+
+---
+
+## 3. 📚 Libraries & Frameworks
+
+### 3.1 pandas
+
+Purpose:
+
+* Reading and writing CSV files
+* Data cleaning and manipulation
+* Grouping data for monthly and category analysis
+
+Used for:
+
+* Expense aggregation
+* Monthly calculations
+* Category breakdown
+
+---
+
+### 3.2 matplotlib
+
+Purpose:
+
+* Data visualization
+
+Used for:
+
+* Bar chart → category-wise spending
+* Pie chart → payment mode distribution
+* Line chart → monthly spending trend
+
+---
+
+### 3.3 scikit-learn
+
+Purpose:
+
+* Machine learning implementation
+
+Used for:
+
+* Linear Regression model
+* Training on monthly expense data
+* Predicting next month’s expense
+
+---
+
+### 3.4 datetime
+
+Purpose:
+
+* Date validation
+* Monthly grouping
+* Date range filtering
+
+---
+
+### 3.5 os (Built-in)
+
+Purpose:
+
+* File existence check
+* Automatic CSV file creation
+
+---
+
+## 4. 🗄️ Data Storage
+
+### CSV File (expenses.csv)
+
+Reason for selection:
+
+* Lightweight
+* No database setup required
+* Easy integration with pandas
+* Suitable for small datasets
+
+Data Fields:
+
+* Date
+* Category
+* Amount
+* Payment Mode
+
+---
+
+## 5. 🧠 Machine Learning Stack
+
+### Model Used
+
+Linear Regression
+
+### Input
+
+Monthly total expenses
+
+### Output
+
+Predicted next month expense
+
+### Reason for Selection
+
+* Simple to implement
+* Suitable for beginner-level ML
+* Works well for trend-based numeric prediction
+
+---
+
+## 6. 🏗️ Development Environment
+
+* IDE: Visual Studio Code
+* Python Version: 3.10 or higher
+* Operating System: Cross-platform (Windows, macOS, Linux)
+
+---
+
+## 7. 📦 Dependency Management
+
+A `requirements.txt` file will be used to manage dependencies.
+
+Contents:
+
+```
+pandas
+matplotlib
+scikit-learn
+```
+
+Installation command:
+
+```
+pip install -r requirements.txt
+```
+
+---
+
+## 8. ⚙️ System Requirements
+
+### Hardware
+
+* Minimum 4 GB RAM
+* 500 MB free disk space
+
+### Software
+
+* Python 3.10+
+* VS Code or any Python IDE
+
+---
+
+## 9. 🔒 Security Considerations
+
+* Local file storage only
+* No external API calls
+* No user authentication required
+
+---
+
+## 10. 📈 Scalability Considerations
+
+Future upgrades may include:
+
+* SQLite database integration
+* Streamlit web interface
+* Cloud deployment
+* Advanced ML models
+
+---
+
+## 11. 📊 Technology Justification
+
+| Component     | Technology   | Justification                     |
+| ------------- | ------------ | --------------------------------- |
+| Language      | Python       | Fast development and ML support   |
+| Data Handling | pandas       | Efficient data processing         |
+| Visualization | matplotlib   | Simple chart generation           |
+| ML Model      | scikit-learn | Easy regression implementation    |
+| Storage       | CSV          | Lightweight and beginner-friendly |
+
+---
+
+## 12. 🚀 Summary
+
+The selected tech stack provides:
+
+* Simplicity for development
+* Strong analytics capability
+* Basic machine learning support
+* Easy deployment on local systems
+
+It is optimized for a student-level data analytics project while demonstrating industry-relevant tools.
+
